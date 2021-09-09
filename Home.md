@@ -25,12 +25,13 @@ To do:  (not in any particular order)
 11. Randomize starting ball position
 12. Add degree of difficulty
 13. Add option to change default speed (of ball)
-14. Add acceleration, momentum, gravity? to ball
+14. Add acceleration, momentum, weight?, size to ball
 15. Add responsivity to paddles
 16. Add score board
 17. Add gaming structure - start, end, save, game tally, player 1/2
 18. Add timer
 19. Add moving targets
 20. Add moving obstructions
+21. Add option to change size of paddles
 
 
