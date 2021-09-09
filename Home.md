@@ -22,5 +22,15 @@ To do:  (not in any particular order)
 8. Add obstructions
 9. Add more windows
 10. Allow balls to pass between windows
+11. Randomize starting ball position
+12. Add degree of difficulty
+13. Add option to change default speed (of ball)
+14. Add acceleration, momentum, gravity? to ball
+15. Add responsivity to paddles
+16. Add score board
+17. Add gaming structure - start, end, save, game tally, player 1/2
+18. Add timer
+19. Add moving targets
+20. Add moving obstructions
 
 
